@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="be">
+<head>
+    <meta charset="UTF-8">
+    <title>ВНа Каляды к сыну</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <!-- Стартовы экран -->
+        <div id="setup">
+            <h1> На Каляды к сыну</h1>
+            <button class="start-btn" onclick="startQuiz()">Пачаць</button>
+        </div>
+        
+        <div id="game" class="hidden">
+            
+            <h2 id="question-text"></h2> 
+            <div class="options">
+                <button class="option-btn" onclick="checkAnswer(0)" id="btn0"></button>
+                <button class="option-btn" onclick="checkAnswer(1)" id="btn1"></button>
+                <button class="option-btn" onclick="checkAnswer(2)" id="btn2"></button>
+                <button class="option-btn" onclick="checkAnswer(3)" id="btn3"></button>
+            </div>
+        </div>
+
+        <!-- Вынікі -->
+        <div id="result" class="hidden">
+            <h2>Ваш вынік:</h2>
+            <div id="score-text"></div>
+            <div id="review-section">
+                <h3>Вашы адказы:</h3>
+                <div id="answers-list"></div>
+            </div>
+            <button class="start-btn" onclick="location.reload()">Зноў</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+body {
+    background-color: #46178f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.quiz-container {
+    background: white;
+    padding: 60px;
+    border-radius: 25px;
+    width: 1200px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+/* Гэта правіла хавае блокі цалкам */
+.hidden { display: none !important; }
+
+#setup {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+}
+
+h1 { color: #46178f; font-size: 3.5rem; margin-bottom: 40px; }
+h2 { font-size: 2.5rem; margin-bottom: 30px; color: #333; }
+
+.options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.option-btn {
+    padding: 40px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    color: white;
+}
+
+#btn0 { background-color: #e21b3c; }
+#btn1 { background-color: #1368ce; }
+#btn2 { background-color: #d89e00; }
+#btn3 { background-color: #26890c; }
+
+.start-btn {
+    background: #46178f;
+    color: white;
+    padding: 25px 80px;
+    border: none;
+    border-radius: 15px;
+    font-size: 2rem;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+#answers-list {
+    max-height: 400px; 
+    overflow-y: auto;
+    text-align: left;
+    background: #f1f1f1;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.answer-item {
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    background: white;
+}
+
+.status-ok { border-left: 8px solid #26890c; }
+.status-err { border-left: 8px solid #e21b3c; }
+
+.correct { color: #26890c; font-weight: bold; }
+.wrong { color: #e21b3c; font-weight: bold; text-decoration: line-through; }
+#score-text { font-size: 5rem; font-weight: bold; color: #46178f; margin: 20px; }
